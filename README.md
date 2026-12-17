@@ -76,5 +76,8 @@ This repository contains the **documentation only** (this README and the [`docs/
 
 - **Game design and development:** Ololade Dosumu ([@DrDUO](https://github.com/DrDUO))
 - **Version:** 2.0 (December 2026)
+  
+## License
+_© 2026 DUO. All Rights Reserved_
 
 > **Note:** Club, national-team and competition names and crests are the property of their respective owners and are shown for identification only. Review the licensing position before any commercial or large-scale public release.
